@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-duplicate-hunter",
+  "version": "1.0.0",
+  "description": "Find groups of byte-identical files without changing originals.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-duplicate-hunter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-duplicate-hunter/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-duplicate-hunter.cjs",
+  "bin": {
+    "mc0de-duplicate-hunter": "./mc0de-duplicate-hunter.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-duplicate-hunter.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "duplicate-hunter",
+    "duplicate",
+    "hunter"
+  ]
+}
